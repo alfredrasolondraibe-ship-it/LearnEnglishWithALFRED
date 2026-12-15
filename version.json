@@ -1,7 +1,8 @@
 ﻿{
   "versionCode": 2,
   "versionName": "1.1",
-  "downloadUrl": "https://github.com/alfredrasondraibe-ship-it/LearnEnglishWithALFRED/releases/download/v1.1/app-release.apk",
+  "downloadUrl": "https://github.com/alfredrasolondraibe-ship-it/LearnEnglishWithALFRED/releases/download/v1.1/app-release.apk",
   "sha256": "7A48720D43D0A5F7D4F626D8C2D5577E4B051FD3812F3AC31B6F0756F494B196",
   "changelog": "Added in-app update support and SHA-256 verification."
 }
+
